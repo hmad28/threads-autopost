@@ -1,0 +1,16 @@
+[project]
+name = "threads-worker"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "threads-core",
+    "celery[redis]>=5.4",
+    "redis>=5.0",
+]
+
+[tool.uv.sources]
+threads-core = { path = "../../packages/core", editable = true }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

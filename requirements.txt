@@ -1,0 +1,12 @@
+# Core package (editable)
+-e packages/core
+
+# API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+alembic>=1.13
+
+# Worker
+celery[redis]>=5.4
+redis>=5.0

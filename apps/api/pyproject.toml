@@ -1,0 +1,18 @@
+[project]
+name = "threads-api"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "threads-core",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-multipart>=0.0.9",
+    "alembic>=1.13",
+]
+
+[tool.uv.sources]
+threads-core = { path = "../../packages/core", editable = true }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
